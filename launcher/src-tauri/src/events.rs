@@ -24,6 +24,7 @@ const EVENTS: &[Event] = &[
     Event { id: "hoppip", year: 2026, month: 3, day: 12 },
     Event { id: "bulbasaur", year: 2026, month: 4, day: 21 },
     Event { id: "sableye", year: 2026, month: 5, day: 1 },
+    Event { id: "delibird", year: 2026, month: 12, day: 11 },
 ];
 
 #[derive(Clone, Copy, Debug, PartialEq)]
@@ -86,7 +87,7 @@ mod tests {
     #[test]
     fn every_event_uses_its_local_start_date() {
         let now = now(2026, 11, 8, 12, 0);
-        for (id, year, month, day) in [("copycat", 2026, 4, 2), ("hoppip", 2026, 3, 12), ("bulbasaur", 2026, 4, 21), ("sableye", 2026, 5, 1)] {
+        for (id, year, month, day) in [("copycat", 2026, 4, 2), ("hoppip", 2026, 3, 12), ("bulbasaur", 2026, 4, 21), ("sableye", 2026, 5, 1), ("delibird", 2026, 12, 11)] {
             let event = EVENTS.iter().find(|event| event.id == id).unwrap();
             assert_eq!((event.year, event.month, event.day), (year, month, day));
             let dir = tmp(Some(&format!("[time]\nevent_preset = {}\n", id)));

@@ -331,6 +331,7 @@ export default {
   'Timed event (March 12, 2026)': 'Evento por tiempo limitado (12 de marzo de 2026)',
   'Timed event (April 21, 2026)': 'Evento por tiempo limitado (21 de abril de 2026)',
   'Timed event (May 1, 2026)': 'Evento por tiempo limitado (1 de mayo de 2026)',
+  'Delibird\'s Gift Swap (December 11, 2026)': 'Intercambio de regalos de Delibird (11 de diciembre de 2026)',
   'Running jump keeps speed': 'El salto en carrera conserva la velocidad',
   'Camera aim': 'Apuntado de cámara',
   'Abilities and tools aim where the camera looks instead of where your character faces, and your character turns to the target when the ability starts.': 'Las habilidades y herramientas apuntan hacia donde mira la cámara en lugar de hacia donde mira tu personaje, y tu personaje se gira hacia el objetivo cuando empieza la habilidad.',
