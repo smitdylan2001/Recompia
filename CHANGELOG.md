@@ -4,7 +4,7 @@
 
 ### Added (Launcher)
 - **Before** The timed-event toggle had no preset for Delibird's Gift Swap, the 2026 Christmas event.
-- **Now** Settings > Gameplay > timed events has Delibird's Gift Swap (December 11, 2026), the first day of the event, so Delibird appears in your town, and a countdown preset (December 26, 2026) for the second half with the New Year countdown. The countdown preset sets the clock to 5:00 p.m. that day, because the event's own 5:00 a.m. start does not always trigger it.
+- **Now** Settings > Gameplay > timed events has Delibird's Gift Swap (December 11, 2026), the first day of the event, so Delibird appears in your town, and a countdown preset (December 26, 2026) for the second half with the New Year countdown.
 - **Still not** Update only: no Set up again, shaders are unchanged.
 
 ### High refresh rates and graphics settings
