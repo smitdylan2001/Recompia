@@ -332,6 +332,7 @@ export default {
   'Timed event (April 21, 2026)': '기간 한정 이벤트 (2026년 4월 21일)',
   'Timed event (May 1, 2026)': '기간 한정 이벤트 (2026년 5월 1일)',
   'Delibird\'s Gift Swap (December 11, 2026)': '델리버드의 선물 교환 (2026년 12월 11일)',
+  'Delibird\'s Gift Swap, countdown (December 26, 2026)': '델리버드의 선물 교환, 카운트다운 (2026년 12월 26일)',
   'Running jump keeps speed': '달리기 점프가 속도를 유지함',
   'Camera aim': '카메라 조준',
   'Abilities and tools aim where the camera looks instead of where your character faces, and your character turns to the target when the ability starts.': '능력과 도구가 캐릭터가 바라보는 방향이 아니라 카메라가 바라보는 곳을 조준하며, 능력이 시작될 때 캐릭터가 대상 쪽으로 몸을 돌립니다.',

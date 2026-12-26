@@ -261,6 +261,7 @@ const TIMED_EVENTS = [
   { id: 'bulbasaur', label: t('Timed event (April 21, 2026)') },
   { id: 'sableye', label: t('Timed event (May 1, 2026)') },
   { id: 'delibird', label: t("Delibird's Gift Swap (December 11, 2026)") },
+  { id: 'delibird_countdown', label: t("Delibird's Gift Swap, countdown (December 26, 2026)") },
 ];
 const clockScope = (src) => (has(src, AT_CLOCK_SCOPE) && word(rawOf(src, AT_CLOCK_SCOPE)) === 'all' ? 'all' : 'user');
 const scopeNeedsReset = (src) => clockScope(src) === 'all';

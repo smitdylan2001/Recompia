@@ -332,6 +332,7 @@ export default {
   'Timed event (April 21, 2026)': '期間限定イベント（2026年4月21日）',
   'Timed event (May 1, 2026)': '期間限定イベント（2026年5月1日）',
   'Delibird\'s Gift Swap (December 11, 2026)': 'デリバードのプレゼント交換（2026年12月11日）',
+  'Delibird\'s Gift Swap, countdown (December 26, 2026)': 'デリバードのプレゼント交換・カウントダウン（2026年12月26日）',
   'Running jump keeps speed': '走りジャンプで速度を維持',
   'Camera aim': 'カメラエイム',
   'Abilities and tools aim where the camera looks instead of where your character faces, and your character turns to the target when the ability starts.': 'アビリティやツールは、キャラクターの向きではなくカメラの向きを狙い、アビリティの開始時にキャラクターがターゲットの方を向きます。',
