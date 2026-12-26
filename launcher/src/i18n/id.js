@@ -339,6 +339,7 @@ export default {
   'Timed event (April 21, 2026)': 'Event berjangka waktu (21 April 2026)',
   'Timed event (May 1, 2026)': 'Event berjangka waktu (1 Mei 2026)',
   'Delibird\'s Gift Swap (December 11, 2026)': 'Tukar Hadiah Delibird (11 Desember 2026)',
+  'Delibird\'s Gift Swap, countdown (December 26, 2026)': 'Tukar Hadiah Delibird, hitung mundur (26 Desember 2026)',
   'Running jump keeps speed': 'Lompat sambil berlari mempertahankan kecepatan',
   'Camera aim': 'Bidikan kamera',
   'Abilities and tools aim where the camera looks instead of where your character faces, and your character turns to the target when the ability starts.': 'Kemampuan dan alat membidik ke arah pandangan kamera, bukan arah hadap karakter Anda, dan karakter akan berbalik ke target saat kemampuan dimulai.',

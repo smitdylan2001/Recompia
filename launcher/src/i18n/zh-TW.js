@@ -332,6 +332,7 @@ export default {
   'Timed event (April 21, 2026)': '限時活動（2026 年 4 月 21 日）',
   'Timed event (May 1, 2026)': '限時活動（2026 年 5 月 1 日）',
   'Delibird\'s Gift Swap (December 11, 2026)': '信使鳥的禮物交換（2026 年 12 月 11 日）',
+  'Delibird\'s Gift Swap, countdown (December 26, 2026)': '信使鳥的禮物交換・倒數（2026 年 12 月 26 日）',
   'Running jump keeps speed': '跑動跳躍保持速度',
   'Camera aim': '相機瞄準',
   'Abilities and tools aim where the camera looks instead of where your character faces, and your character turns to the target when the ability starts.': '技能和工具會瞄準相機所看的方向，而不是角色面朝的方向，並且技能開始時角色會轉向目標。',
