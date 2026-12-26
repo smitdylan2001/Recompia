@@ -3,6 +3,11 @@
 ## Unreleased
 
 ### Added (Launcher)
+- **Before** The timed-event toggle only had presets for Hoppip, Copycat, Bulbasaur, Sableye and Delibird.
+- **Now** It also has presets for the rest of the 2026 events, each on its first day: Wish Upon a Jirachi (June 23), Zorua's Hide-and-Sneak Contest (July 19), Fetching Scales for Feebas (August 13), Bulbasaur's Jump Rope Contest second run (September 20), Pumpkaboo's Sweet Surprises (October 17) and Apples to Applin (November 16).
+- **Still not** Update only: no Set up again, shaders are unchanged.
+
+### Added (Launcher)
 - **Before** The timed-event toggle had no preset for Delibird's Gift Swap, the 2026 Christmas event.
 - **Now** Settings > Gameplay > timed events has Delibird's Gift Swap (December 11, 2026), the first day of the event, so Delibird appears in your town, and a countdown preset (December 26, 2026) for the second half with the New Year countdown.
 - **Still not** Update only: no Set up again, shaders are unchanged.

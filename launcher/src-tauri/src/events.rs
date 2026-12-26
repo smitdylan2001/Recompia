@@ -24,6 +24,12 @@ const EVENTS: &[Event] = &[
     Event { id: "hoppip", year: 2026, month: 3, day: 12 },
     Event { id: "bulbasaur", year: 2026, month: 4, day: 21 },
     Event { id: "sableye", year: 2026, month: 5, day: 1 },
+    Event { id: "jirachi", year: 2026, month: 6, day: 23 },
+    Event { id: "zorua", year: 2026, month: 7, day: 19 },
+    Event { id: "feebas", year: 2026, month: 8, day: 13 },
+    Event { id: "bulbasaur_autumn", year: 2026, month: 9, day: 20 },
+    Event { id: "pumpkaboo", year: 2026, month: 10, day: 17 },
+    Event { id: "applin", year: 2026, month: 11, day: 16 },
     Event { id: "delibird", year: 2026, month: 12, day: 11 },
     Event { id: "delibird_countdown", year: 2026, month: 12, day: 26 },
 ];
@@ -88,7 +94,7 @@ mod tests {
     #[test]
     fn every_event_uses_its_local_start_date() {
         let now = now(2026, 11, 8, 12, 0);
-        for (id, year, month, day) in [("copycat", 2026, 4, 2), ("hoppip", 2026, 3, 12), ("bulbasaur", 2026, 4, 21), ("sableye", 2026, 5, 1), ("delibird", 2026, 12, 11), ("delibird_countdown", 2026, 12, 26)] {
+        for (id, year, month, day) in [("copycat", 2026, 4, 2), ("hoppip", 2026, 3, 12), ("bulbasaur", 2026, 4, 21), ("sableye", 2026, 5, 1), ("jirachi", 2026, 6, 23), ("zorua", 2026, 7, 19), ("feebas", 2026, 8, 13), ("bulbasaur_autumn", 2026, 9, 20), ("pumpkaboo", 2026, 10, 17), ("applin", 2026, 11, 16), ("delibird", 2026, 12, 11), ("delibird_countdown", 2026, 12, 26)] {
             let event = EVENTS.iter().find(|event| event.id == id).unwrap();
             assert_eq!((event.year, event.month, event.day), (year, month, day));
             let dir = tmp(Some(&format!("[time]\nevent_preset = {}\n", id)));

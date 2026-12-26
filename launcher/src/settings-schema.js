@@ -261,6 +261,12 @@ const TIMED_EVENTS = [
   { id: 'bulbasaur', label: t('Timed event (April 21, 2026)') },
   { id: 'sableye', label: t('Timed event (May 1, 2026)') },
   { id: 'delibird', label: t("Delibird's Gift Swap (December 11, 2026)") },
+  { id: 'jirachi', label: t("Wish Upon a Jirachi (June 23, 2026)") },
+  { id: 'zorua', label: t("Zorua's Hide-and-Sneak Contest (July 19, 2026)") },
+  { id: 'feebas', label: t("Fetching Scales for Feebas (August 13, 2026)") },
+  { id: 'bulbasaur_autumn', label: t("Bulbasaur's Jump Rope Contest, second run (September 20, 2026)") },
+  { id: 'pumpkaboo', label: t("Pumpkaboo's Sweet Surprises (October 17, 2026)") },
+  { id: 'applin', label: t("Apples to Applin (November 16, 2026)") },
   { id: 'delibird_countdown', label: t("Delibird's Gift Swap, countdown (December 26, 2026)") },
 ];
 const clockScope = (src) => (has(src, AT_CLOCK_SCOPE) && word(rawOf(src, AT_CLOCK_SCOPE)) === 'all' ? 'all' : 'user');
