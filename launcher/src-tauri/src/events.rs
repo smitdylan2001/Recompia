@@ -17,15 +17,17 @@ struct Event {
     year: i32,
     month: u32,
     day: u32,
+    /// Local hour the clock is set to; the countdown preset sits at 17:00 because the event's own 5:00 start does not always trigger it.
+    hour: u32,
 }
 
 const EVENTS: &[Event] = &[
-    Event { id: "copycat", year: 2026, month: 4, day: 2 },
-    Event { id: "hoppip", year: 2026, month: 3, day: 12 },
-    Event { id: "bulbasaur", year: 2026, month: 4, day: 21 },
-    Event { id: "sableye", year: 2026, month: 5, day: 1 },
-    Event { id: "delibird", year: 2026, month: 12, day: 11 },
-    Event { id: "delibird_countdown", year: 2026, month: 12, day: 26 },
+    Event { id: "copycat", year: 2026, month: 4, day: 2, hour: 9 },
+    Event { id: "hoppip", year: 2026, month: 3, day: 12, hour: 9 },
+    Event { id: "bulbasaur", year: 2026, month: 4, day: 21, hour: 9 },
+    Event { id: "sableye", year: 2026, month: 5, day: 1, hour: 9 },
+    Event { id: "delibird", year: 2026, month: 12, day: 11, hour: 9 },
+    Event { id: "delibird_countdown", year: 2026, month: 12, day: 26, hour: 17 },
 ];
 
 #[derive(Clone, Copy, Debug, PartialEq)]
@@ -56,7 +58,7 @@ fn override_at(dir: &Path, now: &DateTime<Local>) -> Result<Option<ClockOverride
     let event = EVENTS.iter().find(|e| e.id == id).ok_or_else(|| {
         format!("Unknown timed event '{}' in pkp.ini. Choose a valid event or turn all event toggles off.", id)
     })?;
-    let target = Local.with_ymd_and_hms(event.year, event.month, event.day, 9, 0, 0)
+    let target = Local.with_ymd_and_hms(event.year, event.month, event.day, event.hour, 0, 0)
         .single()
         .ok_or_else(|| format!("The local start time for timed event '{}' is not available in this time zone.", id))?;
     let seconds = target.timestamp() - now.timestamp();
@@ -88,12 +90,12 @@ mod tests {
     #[test]
     fn every_event_uses_its_local_start_date() {
         let now = now(2026, 11, 8, 12, 0);
-        for (id, year, month, day) in [("copycat", 2026, 4, 2), ("hoppip", 2026, 3, 12), ("bulbasaur", 2026, 4, 21), ("sableye", 2026, 5, 1), ("delibird", 2026, 12, 11), ("delibird_countdown", 2026, 12, 26)] {
+        for (id, year, month, day, hour) in [("copycat", 2026, 4, 2, 9), ("hoppip", 2026, 3, 12, 9), ("bulbasaur", 2026, 4, 21, 9), ("sableye", 2026, 5, 1, 9), ("delibird", 2026, 12, 11, 9), ("delibird_countdown", 2026, 12, 26, 17)] {
             let event = EVENTS.iter().find(|event| event.id == id).unwrap();
-            assert_eq!((event.year, event.month, event.day), (year, month, day));
+            assert_eq!((event.year, event.month, event.day, event.hour), (year, month, day, hour));
             let dir = tmp(Some(&format!("[time]\nevent_preset = {}\n", id)));
             let got = override_at(&dir, &now).unwrap().unwrap();
-            let target = Local.with_ymd_and_hms(year, month, day, 9, 0, 0).single().unwrap();
+            let target = Local.with_ymd_and_hms(year, month, day, hour, 0, 0).single().unwrap();
             let expected = ((target.timestamp() - now.timestamp()) as f64 / 60.0).round() as i64;
             assert_eq!(got.minutes, expected, "{}", id);
             let _ = fs::remove_dir_all(dir);
